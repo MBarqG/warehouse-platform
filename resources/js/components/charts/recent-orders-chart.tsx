@@ -60,7 +60,7 @@ export function RecentOrdersChart({ data }: RecentOrdersChartProps) {
                                         <div className="text-sm text-muted-foreground">{order.customer.email}</div>
                                     </div>
                                 </TableCell>
-                                <TableCell>{formatCurrency(order.total)}</TableCell>
+                                <TableCell>AED {Number(order.total).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2})}</TableCell>
                                 <TableCell>{formatDate(order.created_at)}</TableCell>
                             </TableRow>
                         ))}
